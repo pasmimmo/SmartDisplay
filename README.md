@@ -1,3 +1,16 @@
+> [!IMPORTANT]
+> **This repository has been archived and moved!**
+>
+> Development of **Smart Display** (2.0.0+ / 2.1.0+ — now with 16MB Flash, okay_nabu Assist/Gemini Voice Assistant, 8-slot Widget Carousel, and LVGL 9) now lives in the unified ESPHome monorepo:
+> - **New Repository**: [pasmimmo/esphome-devices (devices/smart-display)](https://github.com/pasmimmo/esphome-devices/tree/main/devices/smart-display)
+> - **Italian Documentation**: [Documentazione in Italiano](https://github.com/pasmimmo/esphome-devices/blob/main/devices/smart-display/docs/it/readme.md)
+> - **Wiki**: [Smart Display Wiki](https://github.com/pasmimmo/esphome-devices/wiki/Smart-Display)
+> - **Latest Releases**: [smart-display-v2.1.0](https://github.com/pasmimmo/esphome-devices/releases/tag/smart-display-v2.1.0)
+>
+> This archive is kept read-only to preserve existing links and external PR references.
+
+---
+
 # 🔮 SmartDisplay ESP32-S3
 
 <p align="center">
